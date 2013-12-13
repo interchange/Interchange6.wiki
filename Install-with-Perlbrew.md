@@ -9,7 +9,7 @@
 `$ cd ~ic6 && su ic6`<br />
 
 2. **Using curl install perlbrew quickly copy the following line into your terminal shell.**<br />
-`$ \curl -L http://install.perlbrew.pl | bash`<br />
+`$ curl -L http://install.perlbrew.pl | bash`<br />
 
 3. **Initialize perlbrew**<br />
 `$ echo "source ~/perl5/perlbrew/etc/bashrc" >> ~/.bash_profile`
@@ -32,6 +32,12 @@
 
 8. **Verify ENV**<br />
 `$ perl -V`<br />
+
+9. **Install cpanm**<br />
+`$ perlbrew install-cpanm`<br />
+
+10. **Install necessary modules**<br />
+`$ cpanm Dancer Interchange6 Interchange6::Schema`<br />
 
 _Read more on perlbrew and other install methods_<br />
 [Perlbrew offical site](https://metacpan.org/pod/App::perlbrew)<br />
