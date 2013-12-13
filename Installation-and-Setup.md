@@ -1,3 +1,8 @@
-# Setup Perl
+# Perl
+* Setup local Perl
+* Setup Perl with Perlbrew
 
-# Install Interchange6::Schema
+# Interchange6::Schema
+* Create sql
+* Populate default data.
+
