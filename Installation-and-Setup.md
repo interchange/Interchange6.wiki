@@ -2,6 +2,8 @@
 
 **Introduction:** In this document we will show you how to install a standalone version of [Perlbrew](http://perlbrew.pl/) with [Carton](http://search.cpan.org/~miyagawa/Carton-v1.0.12/lib/Carton.pm) Perl module management support for the new user ic6.
 
+## Install Perlbrew
+
 1. **As root user** <br />
 `$ adduser ic6`<br />
 `$ cd ~ic6 && su ic6`<br />
