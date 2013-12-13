@@ -15,8 +15,8 @@
 4. **Update shell**<br />
 `$ source ~/.bash_profile`
 
-5. **List available Perl versions**
-`$ perlbrew available`
+5. **List available Perl versions**<br />
+`$ perlbrew available`<br />
   perl-5.18.1 <br />
   perl-5.16.3 <br />
   perl-5.14.4 <br />
