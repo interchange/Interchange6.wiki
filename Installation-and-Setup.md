@@ -3,6 +3,6 @@
 * [Setup Perl with Perlbrew](https://github.com/interchange/Interchange6/wiki/Install-with-Perlbrew)
 
 ### Interchange6::Schema
-* Create sql
+* [Create Interchange6 database](https://github.com/interchange/Interchange6/wiki/Interchange6-Schema-create-database)
 * Populate default data.
 
