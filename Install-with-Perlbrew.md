@@ -28,7 +28,7 @@
 `$ perlbrew install perl-5.18.1`
 
 7. **Change Perl for ic6 user to perl-5.16.3**<br />
-`$ perlbrew switch perl-5.16.1`<br />
+`$ perlbrew switch perl-5.18.1`<br />
 
 8. **Verify ENV**<br />
 `$ perl -V`<br />
