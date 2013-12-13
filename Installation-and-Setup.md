@@ -9,18 +9,18 @@
 2. **Using curl install perlbrew quickly copy the following line into your terminal shell.**<br />
 `\curl -L http://install.perlbrew.pl | bash`<br />
 
-3. **Initialize perlbrew**
+3. **Initialize perlbrew**<br />
 `$ echo "source ~/perl5/perlbrew/etc/bashrc" >> ~/.bash_profile`
 
-4. **Update shell** 
+4. **Update shell**<br />
 `$ source ~/.bash_profile`
 
-# see what perl versions are available
-$ perlbrew available
-  perl-5.18.1
-  perl-5.16.3
-  perl-5.14.4
-  ...
+5. **List available Perl versions**
+`$ perlbrew available <br />
+  perl-5.18.1 <br />
+  perl-5.16.3 <br />
+  perl-5.14.4 <br />
+  ...`<br />
   
 # install perl
 perlbrew install perl-5.16.3
