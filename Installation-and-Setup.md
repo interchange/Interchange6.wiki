@@ -25,13 +25,13 @@
   ...<br />
   
 6. **Install Perl**<br />
-`perlbrew install perl-5.16.3`
+`$ perlbrew install perl-5.16.3`
 
 7. **Change Perl for ic6 user to perl-5.16.3**<br />
-`perlbrew switch perl-5.16.3`<br />
+`$ perlbrew switch perl-5.16.3`<br />
 
 8. **Verify ENV**<br />
-`perl -V`<br />
+`$ perl -V`<br />
 
 _Read more on perlbrew and other install methods_<br />
 [Perlbrew offical site](https://metacpan.org/pod/App::perlbrew)<br />
