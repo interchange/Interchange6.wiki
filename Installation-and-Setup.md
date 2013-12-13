@@ -16,11 +16,11 @@
 `$ source ~/.bash_profile`
 
 5. **List available Perl versions**
-`$ perlbrew available <br />
+`$ perlbrew available`
   perl-5.18.1 <br />
   perl-5.16.3 <br />
   perl-5.14.4 <br />
-  ...`<br />
+  ...<br />
   
 # install perl
 perlbrew install perl-5.16.3
