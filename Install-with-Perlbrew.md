@@ -6,9 +6,9 @@
 
 1. **As root user** <br />
 `$ adduser ic6`<br />
-`$ cd ~ic6 && su ic6`<br />
+`$ su - ic6`<br />
 
-2. **Using curl install perlbrew quickly copy the following line into your terminal shell.**<br />
+2. **Using curl install perlbrew quickly. Copy the following line into your terminal shell.**<br />
 `$ curl -L http://install.perlbrew.pl | bash`<br />
 
 3. **Initialize perlbrew**<br />
