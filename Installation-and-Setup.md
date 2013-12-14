@@ -1,5 +1,5 @@
 ### Perl
-* Setup local Perl
+* [Setup local Perl](https://github.com/interchange/Interchange6/wiki/Install-with-Local-Perl)
 * [Setup Perl with Perlbrew](https://github.com/interchange/Interchange6/wiki/Install-with-Perlbrew)
 
 ### Interchange6::Schema
