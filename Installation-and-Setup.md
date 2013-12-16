@@ -1,6 +1,7 @@
 ### Perl
-* Install Modules
-### Perl Cookbook
+* Install Modules <br />
+
+### HOWTO
 * [Setup local Perl](https://github.com/interchange/Interchange6/wiki/Install-with-Local-Perl)
 * [Setup Perl with Perlbrew](https://github.com/interchange/Interchange6/wiki/Install-with-Perlbrew)
 
