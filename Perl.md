@@ -1,2 +1,2 @@
-###Installing Perl Modules:<br />
+###Installing Perl Modules
 Perl is the core of Interchange6 and requires certain modules to work correctly.
