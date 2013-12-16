@@ -1,6 +1,6 @@
 1. To create the default framework for a dancer app simply `$ dancer -a MyIC6::App`
-`
-+ MyIC6-App
+
+`+ MyIC6-App
 + MyIC6-App/config.yml
 + MyIC6-App/lib
 + MyIC6-App/lib/MyIC6
