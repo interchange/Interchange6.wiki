@@ -1,2 +1,2 @@
 **Interchange6::Schema** - Create Interchange6 database schema (MySQL and PostgreSQL)
-  1. Populate default data.
+  1. After Interchange6::Schema is installed `$ create-interchange6-database' will create SQL files in the folder sql/.
