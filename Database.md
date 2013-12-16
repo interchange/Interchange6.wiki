@@ -1,3 +1,3 @@
 **Interchange6::Schema**
-* Create Interchange6 database schema using Interchange6::Schema
-  * Populate default data.
+* Create Interchange6 database schema (MySQL and PostgreSQL)
+  1. Populate default data.
