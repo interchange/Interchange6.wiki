@@ -6,5 +6,6 @@ Welcome to the Interchange6 wiki!
 * [Perl](https://github.com/interchange/Interchange6/wiki/Perl): is the core of Interchange6 and requires certain modules to work correctly.
 * [Database](https://github.com/interchange/Interchange6/wiki/Database): using Interchange6::Schema you can create and populate the database structure for Interchange6.
 * [Create Dancer App](https://github.com/interchange/Interchange6/wiki/Create-Dancer-App): Put on your Dancing shoes and get a basic Interchange6 App running quick.
+* [Web Stack](https://github.com/interchange/Interchange6/wiki/Web-Stack): Options and HOWTO's
 
 
