@@ -1,4 +1,4 @@
-Introduction:  Interchange6 is an open-source modern Perl eCommerce framework built on the [Dancer](http://www.perldancer.org/) platform.
+**Introduction**:  Interchange6 is an open-source modern Perl eCommerce framework built on the [Dancer](http://www.perldancer.org/) platform.
 
 * [Perl](https://github.com/interchange/Interchange6/wiki/Perl)
 
