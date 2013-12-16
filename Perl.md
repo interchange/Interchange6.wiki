@@ -1,5 +1,5 @@
 ###Installing Modules
-Perl is the core of Interchange6 and requires certain modules to work correctly.  This document will outline the modules necessary to install Interchange6.  Many methods exist for [installing Perl modules](http://www.cpan.org/modules/INSTALL.html).<br />
+Perl is the core of Interchange6 and requires certain modules to work correctly.  This document will outline the modules necessary to install Interchange6.  Many methods and tool exist for [installing Perl modules](http://www.cpan.org/modules/INSTALL.html).<br />
 
 **Core Modules**
 * [Dancer](http://search.cpan.org/~yanick/Dancer/)
