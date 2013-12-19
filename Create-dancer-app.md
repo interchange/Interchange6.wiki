@@ -4,3 +4,5 @@ This document will go through the process of setting up a Dancer app using Inter
 
 1. To create the default framework for a dancer app simply `$ dancer -a MyIC6::App`
 
+## More information coming soon.
+
