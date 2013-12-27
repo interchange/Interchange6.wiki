@@ -10,3 +10,6 @@ Welcome to the Interchange6 wiki!
 
 **Programming**
 * [Search and Indexing](https://github.com/interchange/Interchange6/wiki/Search-and-Indexing)
+
+**Contribution**
+* [Tasks for you](https://github.com/interchange/Interchange6/wiki/Tasks)
