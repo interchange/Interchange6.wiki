@@ -8,4 +8,7 @@
 * Get rid of HTTPS::Any
 * Instructions / Integration for [Business::OnlinePayment::IPayment](https://metacpan.org/pod/Business::OnlinePayment::IPayment)
 
- 
+# Validation
+
+* Based on Data::Transpose [Data::Transpose](https://metacpan.org/pod/Data::Transpose)
+* GTIN similar to: [MooseX::Types::GTIN](https://metacpan.org/pod/MooseX::Types::GTIN)
