@@ -12,3 +12,7 @@
 
 * Based on Data::Transpose [Data::Transpose](https://metacpan.org/pod/Data::Transpose)
 * GTIN similar to: [MooseX::Types::GTIN](https://metacpan.org/pod/MooseX::Types::GTIN)
+
+# Schema
+
+* Find a Perl module which gives us a list of colors for product attributes
