@@ -12,6 +12,12 @@
 
 * [https://github.com/interchange/Business-OnlinePayment-Braintree/issues/2](https://github.com/interchange/Business-OnlinePayment-Braintree/issues/2)
 
+# Email
+
+We are creating emails from HTML templates, so it would makes sense that the subject also comes
+from the HTML template. I would like to use the <title> tag for that, which we can for sure
+grab from Dancer with Flute after expansion.
+
 # Validation
 
 * Based on Data::Transpose [Data::Transpose](https://metacpan.org/pod/Data::Transpose)
