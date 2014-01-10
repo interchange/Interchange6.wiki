@@ -2,6 +2,10 @@
 
 * Rewrite Interchange6::Cart using Moo.
 
+# Table editor
+
+* Optional XLS export
+
 # Business::OnlinePayment
 
 * Add Business::OnlinePayment::Test provider
