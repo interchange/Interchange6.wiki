@@ -30,3 +30,10 @@ grab from Dancer with Flute after expansion.
 # Schema
 
 * Find a Perl module which gives us a list of colors for product attributes
+
+# Orders
+
+## Troubleshooting
+
+* Save order data into file system in case of order errors
+* Notify shop owner in case of problems
