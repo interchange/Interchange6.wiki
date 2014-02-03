@@ -1,6 +1,6 @@
 # Interchange6 module
 
-* Rewrite Interchange6::Cart using Moo.
+* Rewrite Interchange6::Cart using Moo [GH #3] (https://github.com/interchange/Interchange6/issues/3).
 
 # Table editor
 
