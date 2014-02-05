@@ -37,3 +37,10 @@ grab from Dancer with Flute after expansion.
 
 * Save order data into file system in case of order errors
 * Notify shop owner in case of problems
+
+# Flowers
+
+Flowers is our hacking space for Interchange6. It is by no means a demo catalog or template for your
+Interchange6 application. It is useful as testbed though.
+
+Check issues for TODOs.
