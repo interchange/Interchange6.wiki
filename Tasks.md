@@ -12,6 +12,10 @@
 * Get rid of HTTPS::Any
 * Instructions / Integration for [Business::OnlinePayment::IPayment](https://metacpan.org/pod/Business::OnlinePayment::IPayment)
 
+# Shipping
+
+* Shipment::FedEx 
+
 ## Braintree 
 
 * [https://github.com/interchange/Business-OnlinePayment-Braintree/issues/2](https://github.com/interchange/Business-OnlinePayment-Braintree/issues/2)
