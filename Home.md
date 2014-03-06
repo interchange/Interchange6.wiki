@@ -14,3 +14,6 @@ Welcome to the Interchange6 wiki!
 
 **Contribution**
 * [Tasks for you](https://github.com/interchange/Interchange6/wiki/Tasks)
+
+**Scenarios**
+* [Scenarios](https://github.com/interchange/Interchange6/wiki/Scenarios)
