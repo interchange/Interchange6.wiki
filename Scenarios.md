@@ -12,5 +12,6 @@ Using session does not handle this scenario:
 * User saves cart
 * Product prices changes
 * User returns and logs in and saved cart has new price
+
 How do we let user know that price has changed?
 Can we have some way of implementing a business rule that says how long prices are valid for?
