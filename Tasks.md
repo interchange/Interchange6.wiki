@@ -5,6 +5,7 @@
 # Table editor
 
 * Optional XLS export
+* Read-only tables, columns and records
 
 # Business::OnlinePayment
 
