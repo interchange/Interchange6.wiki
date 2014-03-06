@@ -15,6 +15,8 @@
 # Shipping
 
 * Shipment::FedEx 
+* UPS
+* USPS
 
 ## Braintree 
 
