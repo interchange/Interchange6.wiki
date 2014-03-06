@@ -51,3 +51,7 @@ Flowers is our hacking space for Interchange6. It is by no means a demo catalog 
 Interchange6 application. It is useful as testbed though.
 
 Check issues for TODOs.
+
+# Packaging
+
+Package modules for RPM, Debian based distros. Also for your favourite one.
