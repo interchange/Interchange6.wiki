@@ -55,3 +55,7 @@ Check issues for TODOs.
 # Packaging
 
 Package modules for RPM, Debian based distros. Also for your favourite one.
+
+# Password reset
+
+Design + implementation.
