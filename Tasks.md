@@ -15,6 +15,9 @@
 
 # Shipping
 
+We plan to support online and offline shipping rates.
+Also caching for online rates.
+
 * Shipment::FedEx 
 * UPS
 * USPS
