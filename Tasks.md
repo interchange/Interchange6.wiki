@@ -18,6 +18,7 @@
 * Shipment::FedEx 
 * UPS
 * USPS
+* [Business::OfflineShipping](https://github.com/interchange/Business-OfflineShipping)
 
 ## Braintree 
 
