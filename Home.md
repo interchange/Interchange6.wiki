@@ -8,6 +8,9 @@ Welcome to the Interchange6 wiki!
 * [Create Dancer App](https://github.com/interchange/Interchange6/wiki/Create-Dancer-App): Put on your Dancing shoes and get a basic Interchange6 App running quick.
 * [Web Stack](https://github.com/interchange/Interchange6/wiki/Web-Stack): Options and HOWTO's
 
+**Demo Shop (Draft)**
+* [Demo Shop](https://github.com/interchange/Interchange6-Demo-Shop)
+
 **Programming**
 * [Search and Indexing](https://github.com/interchange/Interchange6/wiki/Search-and-Indexing)
 * [I18N](https://github.com/interchange/Interchange6/wiki/I18N)
