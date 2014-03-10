@@ -12,6 +12,7 @@ Welcome to the Interchange6 wiki!
 * [Search and Indexing](https://github.com/interchange/Interchange6/wiki/Search-and-Indexing)
 * [I18N](https://github.com/interchange/Interchange6/wiki/I18N)
 * [DBD Drivers supported by DBIC](https://github.com/interchange/Interchange6/wiki/DBD-Drivers-supported-by-DBIC)
+* [Dancer::Test thoughts](https://github.com/interchange/Interchange6/wiki/Dancer::Test-thoughts) by SysPete
 
 **Contribution**
 * [Tasks for you](https://github.com/interchange/Interchange6/wiki/Tasks)
