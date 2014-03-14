@@ -16,6 +16,7 @@ Welcome to the Interchange6 wiki!
 * [I18N](https://github.com/interchange/Interchange6/wiki/I18N)
 * [DBD Drivers supported by DBIC](https://github.com/interchange/Interchange6/wiki/DBD-Drivers-supported-by-DBIC)
 * [Dancer::Test thoughts](https://github.com/interchange/Interchange6/wiki/Dancer::Test-thoughts) by SysPete
+* [Tax handling in differenf jurisdictions](https://github.com/interchange/Interchange6/wiki/Tax-handling-in-different-jurisdictions)
 
 **Contribution**
 * [Tasks for you](https://github.com/interchange/Interchange6/wiki/Tasks)
