@@ -6,6 +6,10 @@ NOTE: Non-EU businesses which sell electronic services (includes webhosting and 
 
 USA + other - lots to fill in here
 
+## Canada
+
+[Article about GST/HST/PST in Canada](http://sbinfocanada.about.com/od/pst/a/PSTecommerce.htm).
+
 # VAT
 
 [Wkikpedia](http://en.wikipedia.org/wiki/Value_added_tax) has a lot of info though not all accurate and many VAT rates are wrong/missing.
