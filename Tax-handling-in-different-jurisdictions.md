@@ -1,6 +1,6 @@
 Just a skeleton of a document so far but need somewhere to document & discuss.
 
-NOTE: Non-EU businesses which sell electronic services (includes webhosting and music downloads amongst other things) to private customers in the EU must charge VAT on the sale.
+NOTE: Non-EU businesses which sell electronic services (includes webhosting and music downloads amongst other things) to private customers in the EU **should** charge VAT on the sale.
 
 # Sales Tax
 
@@ -27,3 +27,5 @@ USA + other - lots to fill in here
 Malta VAT department has some [decision trees](http://www.vat.gov.mt/en/VAT-Information/technical-information/Documents/decision_trees.pdf) which demonstrate how complex cross-border supply really is.
 
 Out-law.com has a good article on [taxation of e-commerce](http://www.out-law.com/page-7512#VATecomm) based on UK law which includes a reminder that **provision of electronic services from outside the EU to private customers residing in EU member states is liable to VAT in the customer's member state**.
+
+Starting 2015-01-01 B2C supply of 'eservices' within the EU will be subject to VAT at the destination rather than the source. Details of what eservices are can be found in this [PWC article](http://ebiz.pwc.com/2012/10/eu-what-are-eservices/).
