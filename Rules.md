@@ -14,3 +14,4 @@ Requirements:
 * coupons
 * discounts based on delivery of service on future date (pay 8 +weeks before course for discount)
 * product combination discounts: buy B with A and get 5% off A
+* would be cool to be able to use coderefs for really weird conditions
