@@ -1,2 +1,13 @@
 hexfusion has been busy building Rules. This page is for ideas and requirements.
 
+Requirements:
+
+* conditions can included comparison to current date (rules can change from one day to another)
+* possible to match more than one rule and produce a result for every matched rule
+* must have priority so that rules are compared in a fixed order
+* can specify a rule as LAST
+* rule result is some other referenced object (tax/shipping/..)
+* lots of Moo :-)
+* rule can modify input args
+* rule can force a jump back to the start of the rule list (RESET/RESTART?)
+* rule can specify things like $zone->has_country($args->{supplier_country})
