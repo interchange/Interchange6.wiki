@@ -11,3 +11,6 @@ Requirements:
 * rule can modify input args
 * rule can force a jump back to the start of the rule list (RESET/RESTART?)
 * rule can specify things like $zone->has_country($args->{supplier_country})
+* coupons
+* discounts based on delivery of service on future date (pay 8 +weeks before course for discount)
+* product combination discounts: buy B with A and get 5% off A
