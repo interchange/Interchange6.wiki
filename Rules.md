@@ -4,7 +4,7 @@ Requirements:
 
 * conditions can included comparison to current date (rules can change from one day to another)
 * possible to match more than one rule and produce a result for every matched rule
-* must have priority so that rules are compared in a fixed order
+* must have priority so that rules are compared in a fixed order but priority does not have to be unique
 * can specify a rule as LAST
 * rule result is some other referenced object (tax/shipping/..)
 * lots of Moo :-)
