@@ -17,3 +17,11 @@ Requirements:
 * would be cool to be able to use coderefs for really weird conditions
 
 [SysPete's old TaxRules](https://gist.github.com/SysPete/9817984)
+
+* Example of multi level rule data output from find_rule_components.  This should support multiple levels for all rule components.
+
+`{'1' => {'action' => {'name' => 'discount','type' => 'percentage','value' => '100'},
+'condition' => {'operator' => 'greater_than_or_equal_to','value' => '50.00'},
+'object' => {'field' => 'shipping','name' => 'Cart'},
+'result' => {'field' => 'id','name' => 'ShipmentDestination'}},
+'2' => {'condition' => {'operator' => 'less_than_or_equal_to','value' => '150.00'}}}`
