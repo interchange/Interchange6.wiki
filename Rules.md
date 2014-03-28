@@ -20,6 +20,8 @@ Requirements:
 
 * Example of multi level rule data output from find_rule_components.  This should support multiple levels for all rule components.
 
+[Populate script](https://gist.github.com/sbatschelet/9821878)
+
 {'1' => {'action' => {'name' => 'discount','type' => 'percentage','value' => '100'},
 'condition' => {'operator' => 'greater_than_or_equal_to','value' => '50.00'},
 'object' => {'field' => 'shipping','name' => 'Cart'},
