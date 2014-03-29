@@ -28,3 +28,5 @@ Requirements:
 'result' => {'field' => 'id','name' => 'ShipmentDestination'}},
 '2' => {'condition' => {'operator' => 'less_than_or_equal_to','value' => '150.00'}}}
 
+[Rules in dev](https://github.com/interchange/interchange6-schema/blob/features/shipping/lib/Interchange6/Schema/Result/Rule.pm)
+
