@@ -15,5 +15,13 @@ Before pushing any non-trivial changes, run
 ```
 RELEASE_TESTING=1 make test
 ```
-
 and fix any errors that show up from these tests.
+
+# Layout (HTML/CSS)
+
+Add/update version numbers to style sheets after changing them.
+This ensure that HTML stays in sync with CSS.
+
+``` html
+<link rel="stylesheet" type="text/css" media="screen" href="/css/main.css?v=46" />
+```
