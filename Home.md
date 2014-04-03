@@ -12,6 +12,7 @@ Welcome to the Interchange6 wiki!
 * [Demo Shop](https://github.com/interchange/Interchange6-Demo-Shop)
 
 **Programming**
+* [Development Policy](https://github.com/interchange/Interchange6/wiki/Development-Policy)
 * [Search and Indexing](https://github.com/interchange/Interchange6/wiki/Search-and-Indexing)
 * [I18N](https://github.com/interchange/Interchange6/wiki/I18N)
 * [DBD Drivers supported by DBIC](https://github.com/interchange/Interchange6/wiki/DBD-Drivers-supported-by-DBIC)
