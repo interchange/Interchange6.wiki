@@ -2,6 +2,10 @@
 
 Please make really sure that your commits are correct and contain the files you expect.
 
+## Commit messages
+
+Please use **relevant** commit messages and don't repeat them literally if you fix a mistake in an earlier commit.
+
 ## Before push
 
 ### Perl modules
