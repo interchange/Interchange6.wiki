@@ -1,5 +1,8 @@
 These are my thoughts so far. Some of my comments are probably due to lack of knowledge on my part and some are maybe just plain silly/unreasonable but here we go...
 
+Note from racke: We replaced Dancer2::Test in Dancer2 with Plack::Test and I expect the same
+will happen in Dancer1 one as well.
+
 ## Dancer trashes appdir/views on cart create
 in Dancer.pm we have
 ```
