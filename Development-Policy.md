@@ -43,6 +43,9 @@ id attribute.
 * Page not found (400)
 * Error (500)
 
+* Account
+  * View orders (overview + detail)
+
 # DBIC
 
 ## Relationship accessor names
