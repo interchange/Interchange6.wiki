@@ -31,7 +31,7 @@ This ensure that HTML stays in sync with CSS.
 
 NOTE: The following rules do **not** apply to many_to_many relationship bridges.
 
-If the relationship is to a column in a foreign class (i.e. not back to the calling class) then by default the accessor name should be the same as the foreign class name. For example in Zone we have:
+If the relationship is to a column in a foreign class (i.e. not back to the calling class) then by default the accessor name should be the same as the foreign class name. For example in the Zone class we have:
 
 ```
 __PACKAGE__->has_many(
@@ -39,7 +39,7 @@ __PACKAGE__->has_many(
     "zones_id", { cascade_copy => 0, cascade_delete => 0 },
 );
 ```
-If you have several relationships to the same foreign class then the accessor name can be prefixed in order to make the relationship clear. For example in order we have ShippingAddress and Billing Address:
+If you have several relationships to the same foreign class then the accessor name can be prefixed in order to make the relationship clear. For example in the Order class we have ShippingAddress and Billing Address:
 
 ```
 __PACKAGE__->belongs_to(
