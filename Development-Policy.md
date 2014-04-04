@@ -36,6 +36,13 @@ It should be clear what belongs inside the HTML, this is a really bad example:
 Also HTML elements which are supposed to filled with content need either HTML class or
 id attribute.
 
+## List of views for the layout
+
+* ...
+* Email receipt
+* Page not found (400)
+* Error (500)
+
 # DBIC
 
 ## Relationship accessor names
