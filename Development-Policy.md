@@ -25,6 +25,17 @@ This ensure that HTML stays in sync with CSS.
 ``` html
 <link rel="stylesheet" type="text/css" media="screen" href="/css/main.css?v=46" />
 ```
+
+It should be clear what belongs inside the HTML, this is a really bad example:
+
+``` html
+<tr>
+  <td colspan="2">bla</td>
+</tr>              
+```
+Also HTML elements which are supposed to filled with content need either HTML class or
+id attribute.
+
 # DBIC
 
 ## Relationship accessor names
