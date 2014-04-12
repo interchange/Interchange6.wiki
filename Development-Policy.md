@@ -17,6 +17,27 @@ RELEASE_TESTING=1 make test
 ```
 and fix any errors that show up from these tests.
 
+# Debugging
+
+Always include the subject of debugging in the log messsage.
+For example, if you dumping errors:
+
+```perl
+debug to_dumper($errors);
+```
+
+This might result in the following message:
+
+```
+debug @0.070835> $VAR1 = undef;
+```
+
+So other developers will have no clue when looking at the logs, please use instead:
+
+```perl
+debug "Form error: ", to_dumper($errors);
+```
+
 # Layout (HTML/CSS)
 
 Add/update version numbers to style sheets after changing them.
