@@ -38,6 +38,13 @@ So other developers will have no clue when looking at the logs, please use inste
 debug "Form error: ", to_dumper($errors);
 ```
 
+# Tests
+
+In general successful tests should be silent - makes it easier to see what happens.
+
+The standard POD and POD coverage tests should be author tests only, otherwise
+installation may fail unexpectedly.
+
 # Layout (HTML/CSS)
 
 Add/update version numbers to style sheets after changing them.
