@@ -57,6 +57,10 @@ It should be clear what belongs inside the HTML, this is a really bad example:
 Also HTML elements which are supposed to filled with content need either HTML class or
 id attribute.
 
+## List of files for the layout
+
+* [Tab icon](http://en.wikipedia.org/wiki/Favicon)
+
 ## List of views for the layout
 
 * ...
