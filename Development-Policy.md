@@ -8,6 +8,10 @@ Please use **relevant** commit messages and don't repeat them literally if you f
 
 ## Before push
 
+### Dependencies
+
+Please remember to update Makefile.PL (or your choice) with new modules in your code.
+
 ### Perl modules
 
 Before pushing any non-trivial changes, run
