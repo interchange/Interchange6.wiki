@@ -21,7 +21,25 @@ RELEASE_TESTING=1 make test
 ```
 and fix any errors that show up from these tests.
 
-# Debugging
+# Coding Style
+
+## Variable names
+
+Never use the same variable name for different variable types, this
+is really confusing.
+
+```perl
+my $wishlists = MyApp::Wishlists::wishlists_pending();
+my @wishlists = map {$_->{code}} @$wishlists;
+```
+
+Aside from that, this example can be reduced to one line:
+
+```perl
+my @wishlists = map {$_->{code}} @${MyApp::Wishlists::wishlists_pending};
+```
+
+## Debugging
 
 Always include the subject of debugging in the log messsage.
 For example, if you dumping errors:
@@ -115,4 +133,3 @@ __PACKAGE__->belongs_to(
 These rules are checked by `t/schema_sanity.t` when make test is run with RELEASE_TESTING=1.
 
 The schema_sanity tests also check for `size` when it is required and also that column definitions across relationships are compatible (amongst other things).
-
