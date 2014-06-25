@@ -104,6 +104,8 @@ id attribute.
 
 ## Relationship accessor names
 
+### WARNING: This may change pending the outcome of interchange-schema issue 76.
+
 NOTE: The following rules do **not** apply to many_to_many relationship bridges.
 
 If the relationship is to a column in a foreign class (i.e. not back to the calling class) then by default the accessor name should be the same as the foreign class name. For example in the Zone class we have:
