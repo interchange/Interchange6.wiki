@@ -21,6 +21,13 @@ RELEASE_TESTING=1 make test
 ```
 and fix any errors that show up from these tests.
 
+# Security
+
+## Files with sensitive information
+
+This affect files with any type of password, secret token etc. Permission should be as
+restrictive as possible, usually just read/write for the owner of the file.
+
 # Coding Style
 
 ## Variable names
