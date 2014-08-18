@@ -22,6 +22,7 @@ Welcome to the Interchange6 wiki!
 * [Rules](https://github.com/interchange/Interchange6/wiki/Rules)
 * [Populate](https://github.com/interchange/Interchange6/wiki/Populate)
 * Devel::Cover output for [Schema](http://www.sysnix.com/cover_db/interchange6-schema/coverage.html), [Interchange6](http://www.sysnix.com/cover_db/Interchange6/coverage.html) and [Dancer Plugin](http://www.sysnix.com/cover_db/Dancer-Plugin-Interchange6/coverage.html)
+* [Security](https://github.com/interchange/Interchange6/wiki/Security)
 
 **Contribution**
 * [Tasks for you](https://github.com/interchange/Interchange6/wiki/Tasks)
