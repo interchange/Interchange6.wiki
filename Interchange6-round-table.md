@@ -1,3 +1,5 @@
+This document is intended to be an outline for the round table at Perl::Dancer Conference 2014.
+
 # Where we are
 ### Schema
 ### Interchange6
