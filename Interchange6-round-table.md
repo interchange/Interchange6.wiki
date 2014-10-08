@@ -6,6 +6,7 @@
 ***
 
 
-# Where we need to go
+# What is missing
 * Schema
+1. 
 * Interchange6
