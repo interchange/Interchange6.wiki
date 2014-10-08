@@ -13,3 +13,5 @@ This document is intended to be an outline for the round table at Perl::Dancer C
 
 ### Interchange6
 * Cart Attributes: Example: images, available stock.
+* Costs
+* Shipping
