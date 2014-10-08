@@ -7,6 +7,7 @@
 
 
 # What is missing
-* Schema
-1. 
-* Interchange6
+## Schema 
+
+## Interchange6
+* Cart Attributes: Example: images, available stock.
