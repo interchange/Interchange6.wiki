@@ -4,6 +4,8 @@ This document is intended to be an outline for the round table at Perl::Dancer C
 ### Time: 7:45 pm
 ### Location: Conference room
 
+***
+
 # Where we are
 ### Schema
 ### Interchange6
