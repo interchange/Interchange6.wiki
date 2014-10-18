@@ -3,3 +3,5 @@ any suggestion is welcome.
 
 * Modern Perl for Fun & Profit
 * Modern Perl for Entrepreneurs
+* Modern Business Systems with Perl
+* Modern eCommerce with Perl
