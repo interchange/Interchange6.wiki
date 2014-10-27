@@ -5,3 +5,4 @@ any suggestion is welcome.
 * Modern Perl for Entrepreneurs
 * Modern Business Systems with Perl
 * Modern eCommerce with Perl
+* Modern Perl and eCommerce Innovation
