@@ -109,36 +109,10 @@ id attribute.
 
 # DBIC
 
-## Relationship accessor names
+## Relationship accessor/Result names
 
-### WARNING: This may change pending the outcome of interchange-schema issue 76.
+Relationship/result names must be english words satisfying the following constraints
 
-NOTE: The following rules do **not** apply to many_to_many relationship bridges.
-
-If the relationship is to a column in a foreign class (i.e. not back to the calling class) then by default the accessor name should be the same as the foreign class name. For example in the Zone class we have:
-
-```
-__PACKAGE__->has_many(
-    "ZoneCountry", "Interchange6::Schema::Result::ZoneCountry",
-    "zones_id", { cascade_copy => 0, cascade_delete => 0 },
-);
-```
-If you have several relationships to the same foreign class then the accessor name can be prefixed in order to make the relationship clear. For example in the Order class we have ShippingAddress and Billing Address:
-
-```
-__PACKAGE__->belongs_to(
-  "ShippingAddress",
-  "Interchange6::Schema::Result::Address",
-  { addresses_id => "shipping_addresses_id" },
-  { is_deferrable => 1, on_delete => "CASCADE", on_update => "CASCADE" },
-);
-__PACKAGE__->belongs_to(
-  "BillingAddress",
-  "Interchange6::Schema::Result::Address",
-  { addresses_id => "billing_addresses_id" },
-  { is_deferrable => 1, on_delete => "CASCADE", on_update => "CASCADE" },
-);
-```
-These rules are checked by `t/schema_sanity.t` when make test is run with RELEASE_TESTING=1.
-
-The schema_sanity tests also check for `size` when it is required and also that column definitions across relationships are compatible (amongst other things).
+1) the word must be properly and unambiguously singular-and-pluralizable, while remaining colloquial english: e.g. "money" and "media" are to be avoided. Same for things like "pricing" (which while having a plural of "pricings" doesn't sound like anything anyone would say). 
+ 
+2) The chosen words must unambiguously refer to the problem domain; price is a valid word, because it does not have a ton of meanings, as opposed to e.g. "media"
