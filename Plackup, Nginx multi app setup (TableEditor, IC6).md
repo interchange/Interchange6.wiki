@@ -23,7 +23,7 @@ my $app1 = sub {
     setting appdir => $appdir;
     setting environment => 'development';
     Dancer::Config->load;
-    load_app "Angler";
+    load_app "DemoShop";
     Dancer::App->set_running_app("DemoShop");
     $env = shift;
     Dancer::Handler->init_request_headers($env);
@@ -32,7 +32,7 @@ my $app1 = sub {
 };
 
 my $app2 = sub {
-    my $appdir = '/home/sam/applications/TableEditor';
+    $appdir = '/home/sam/applications/TableEditor';
     local $ENV{DANCER_APPDIR} = $appdir;
     setting appdir => $appdir;
     setting environment => 'development';
@@ -48,7 +48,7 @@ my $app2 = sub {
 my $urlmap = Plack::App::URLMap->new;
 $urlmap->map("/" => $app1);
 $urlmap->map("/admin" => $app2);
-$urlmap->map("/ajax-test" => $app3);
 
 my $app = $urlmap->to_app;
 ```
+Note: Although the -E flag is used in plackup I still have to set ```setting environment => 'development';``` for this to work correctly past the 1st app.  Otherwise the config.yml was read but not environment/development.yml.
