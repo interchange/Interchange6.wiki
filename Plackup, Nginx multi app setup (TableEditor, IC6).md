@@ -1,6 +1,6 @@
 Using TableEditor as the back-end for Interchange6 seems a logical path.  This document is intended to give you the information nessisary to setup Nginx with Plack in a multi-app environment.
 
-# example multi app pgsi file
+### example multi-app pgsi file
 ```
 #!/usr/bin/env perl
 
