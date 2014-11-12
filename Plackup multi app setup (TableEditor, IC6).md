@@ -1,4 +1,4 @@
-Using TableEditor as the back-end for Interchange6 is like ice cream and apple pie.  This document is intended to give you the information nessisary to setup Plack in a multi-app environment.
+Using TableEditor as the back-end for Interchange6 is like using ice cream with apple pie.  This document is intended to give you the information nessisary to setup Plack in a multi-app environment.
 
 ### example multi-app pgsi file
 ```
