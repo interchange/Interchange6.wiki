@@ -6,3 +6,4 @@ any suggestion is welcome.
 * Modern Business Systems with Perl
 * Modern eCommerce with Perl
 * Modern Perl and eCommerce Innovation
+* Modern Perl Voodoo and Innovations
