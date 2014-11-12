@@ -15,24 +15,22 @@ use Plack::App::URLMap;
 use lib '/home/sam/applications/DemoShop/lib';
 use lib '/home/sam/applications/TableEditor/lib';
 
-my ($appdir, $env, $req, $urlmap, $app);
-
 my $app1 = sub {
-    $appdir = '/home/sam/applications/DemoShop';
+    my $appdir = '/home/sam/applications/DemoShop';
     local $ENV{DANCER_APPDIR} = $appdir;
     setting appdir => $appdir;
     setting environment => 'development';
     Dancer::Config->load;
     load_app "DemoShop";
     Dancer::App->set_running_app("DemoShop");
-    $env = shift;
+    my $env = shift;
     Dancer::Handler->init_request_headers($env);
-    $req = Dancer::Request->new(env => $env);
+    my $req = Dancer::Request->new(env => $env);
     Dancer->dance($req);
 };
 
 my $app2 = sub {
-    $appdir = '/home/sam/applications/TableEditor';
+    my $appdir = '/home/sam/applications/TableEditor';
     local $ENV{DANCER_APPDIR} = $appdir;
     setting appdir => $appdir;
     setting environment => 'development';
