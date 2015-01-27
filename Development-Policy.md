@@ -67,6 +67,18 @@ So other developers will have no clue when looking at the logs, please use inste
 debug "Form error: ", to_dumper($errors);
 ```
 
+### JavaScript
+
+First of all we recommend to really use the JavaScript console.
+
+For example, a nice way to output a Jquery DOM element is as follows:
+
+```
+console.log("Item foo: " + $('#foo').prop('outerHTML'));
+```
+
+
+
 # Tests
 
 In general successful tests should be silent - makes it easier to see what happens.
