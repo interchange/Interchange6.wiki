@@ -11,12 +11,13 @@ while prices are reasonable and we can cut good hotel deals.
 
 Topic
 
-The conference title will stay "Perl::Dancer Conference", but we will focus on certain themes such
-as Ecommerce, mobile web + payment, Dancer, DBIC. Please let us know
-what interests you most.
+The conference title will stay "Perl::Dancer Conference", but we will focus on several 
+related themes such as Ecommerce, mobile web + payment, Dancer and DBIx::Class. 
+Please let us know what interests you most.
 
 Dates
 
-We plan for mid/end of October or beginning of November. Please let us know
-what fits best for you.
+We plan for the week of 19th-23th October. Please let us know whether these dates
+fit in your schedule or not.
+
 
