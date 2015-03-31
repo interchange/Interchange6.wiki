@@ -11,7 +11,7 @@ while prices are reasonable and we can cut good hotel deals.
 
 Topic
 
-We won't change conference title this year, but focus on certain themes such
+The conference title will stay "Perl::Dancer Conference", but we will focus on certain themes such
 as Ecommerce, mobile web + payment, Dancer, DBIC. Please let us know
 what interests you most.
 
