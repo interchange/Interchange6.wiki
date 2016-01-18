@@ -25,6 +25,7 @@ Welcome to the Interchange6 wiki!
  * [Interchange6::Schema](http://www.sysnix.com/cover_db/interchange6-schema/coverage.html)
  * [Interchange6](http://www.sysnix.com/cover_db/Interchange6/coverage.html)
  * [Dancer::Plugin::Interchange6](http://www.sysnix.com/cover_db/Dancer-Plugin-Interchange6/coverage.html)
+ * [Dancer2::Plugin::Auth::Extensible](http://www.sysnix.com/cover_db/Dancer2-Plugin-Auth-Extensible/coverage.html)
  * [Template::Flute](http://www.sysnix.com/cover_db/Template-Flute/coverage.html)
 
 **Contribution**
