@@ -37,7 +37,7 @@
 `$ perlbrew install-cpanm`<br />
 
 10. **Install necessary modules**<br />
-`$ cpanm Dancer Dancer::Plugin::Interchange6 Interchange6 Interchange6::Schema`<br />
+`$ cpanm Dancer2 Dancer2::Plugin::Interchange6 Interchange6 Interchange6::Schema`<br />
 
 _Read more on perlbrew and other install methods_<br />
 [Perlbrew offical site](https://metacpan.org/pod/App::perlbrew)<br />
